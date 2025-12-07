@@ -1,0 +1,35 @@
+.enquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enquiry-form input,
+.enquiry-form textarea {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.enquiry-form textarea {
+  min-height: 100px;
+}
+
+.enquiry-form button {
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enquiry-form button:hover {
+  opacity: 0.9;
+}
+
+.success-message {
+  color: green;
+  font-weight: bold;
+}

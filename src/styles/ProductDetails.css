@@ -1,0 +1,33 @@
+.product-details-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background-color: lightyellow;
+}
+
+.product-details-container img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-info {
+  margin-top: 15px;
+}
+
+.product-info h2 {
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  margin: 8px 0;
+}
+
+
+.enquiry-box {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+}
